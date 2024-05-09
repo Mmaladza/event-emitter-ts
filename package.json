@@ -1,0 +1,8 @@
+{
+  "name": "event-emitter-ts",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": { "build": "tsc", "test": "node --experimental-vm-modules tests/run.mjs" },
+  "devDependencies": { "typescript": "^5.0.0" },
+  "license": "MIT"
+}
